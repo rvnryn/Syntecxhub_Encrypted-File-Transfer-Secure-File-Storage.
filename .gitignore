@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets, keys, certificates and server data
+.env
+certificates/*.crt
+certificates/*.key
+certificates/*.csr
+certificates/*.pem
+client_keys/
+storage/encrypted/*
+storage/metadata/*
+!storage/encrypted/.gitkeep
+!storage/metadata/.gitkeep
+
+# Local downloads / test artifacts
+downloads/
+*.log
